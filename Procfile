@@ -1,1 +1,1 @@
-web: localfood-go-api
+web: ./out
